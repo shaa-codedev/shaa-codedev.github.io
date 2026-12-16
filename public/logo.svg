@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" width="180" height="48" fill="none" role="img" aria-label="E. Shanmugam Logo">
+  <defs>
+    <linearGradient id="esGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Square Icon Container -->
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="url(#esGrad)" />
+
+  <!-- Geometric 'E' + 'S' Monogram -->
+  <path d="M12 16H21M12 24H19M12 32H21M12 16V32" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M31 18.5C31 17 29.6 16 27.5 16C25.4 16 24 17 24 18.5C24 22.2 31 21.8 31 25.5C31 27 29.6 28 27.5 28C25.4 28 24 27 24 25.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" />
+
+  <!-- Live Status Dot -->
+  <circle cx="31" cy="32" r="2.2" fill="#10B981" />
+
+  <!-- Brand Wordmark -->
+  <text x="52" y="25" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#0F172A" letter-spacing="-0.02em">
+    Shanmugam
+  </text>
+  <text x="52" y="39" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#0284C7" letter-spacing="0.06em">
+    .NET • REACT • AI
+  </text>
+</svg>

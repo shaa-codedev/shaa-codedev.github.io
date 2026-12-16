@@ -11,6 +11,7 @@ import {
   Printer,
 } from "lucide-react";
 import { PORTFOLIO_DATA, type SkillCategoryFilter } from "@/data/portfolio";
+import { BrandLogo } from "@/components/BrandLogo";
 import { withBasePath } from "@/lib/utils";
 
 const FILTERS: SkillCategoryFilter[] = ["All", ".NET", "React.js", "SQL", "Power BI"];
@@ -33,11 +34,16 @@ export function Resume() {
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
         {/* Print-Only Resume Identity Banner */}
         <div className="hidden print-only mb-6 border-b border-slate-300 pb-4">
-          <h1 className="text-2xl font-bold text-slate-900">{PORTFOLIO_DATA.profile.name}</h1>
-          <p className="text-sm font-medium text-slate-700">
-            {PORTFOLIO_DATA.profile.headlineRole}
-          </p>
-          <p className="mt-1 text-xs text-slate-600">
+          <div className="flex items-center gap-3">
+            <BrandLogo variant="icon" className="h-10 w-10 shrink-0" decorative />
+            <div>
+              <h1 className="text-2xl font-bold text-slate-900">{PORTFOLIO_DATA.profile.name}</h1>
+              <p className="text-sm font-medium text-slate-700">
+                {PORTFOLIO_DATA.profile.headlineRole}
+              </p>
+            </div>
+          </div>
+          <p className="mt-2 text-xs text-slate-600">
             {PORTFOLIO_DATA.profile.email} | {PORTFOLIO_DATA.profile.phoneDisplay} |{" "}
             {PORTFOLIO_DATA.profile.locationShort} | {PORTFOLIO_DATA.profile.linkedinHandle}
           </p>

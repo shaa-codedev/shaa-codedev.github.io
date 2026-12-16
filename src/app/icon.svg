@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 2 44 44" width="44" height="44" fill="none">
+  <defs>
+    <linearGradient id="esFavGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="url(#esFavGrad)" />
+  <path d="M12 16H21M12 24H19M12 32H21M12 16V32" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M31 18.5C31 17 29.6 16 27.5 16C25.4 16 24 17 24 18.5C24 22.2 31 21.8 31 25.5C31 27 29.6 28 27.5 28C25.4 28 24 27 24 25.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" />
+  <circle cx="31" cy="32" r="2.2" fill="#10B981" />
+</svg>

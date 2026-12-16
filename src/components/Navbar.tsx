@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Download, Menu, X } from "lucide-react";
 import { PORTFOLIO_DATA } from "@/data/portfolio";
+import { BrandLogo } from "@/components/BrandLogo";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
 export function Navbar() {
@@ -45,19 +46,14 @@ export function Navbar() {
   return (
     <header className="no-print sticky top-0 z-50 w-full border-b border-[var(--border-subtle)] bg-[var(--bg-surface)]/80 backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6 lg:px-8">
-        {/* Monogram */}
+        {/* Brand Logo */}
         <a
           href="#home"
           onClick={() => setMobileMenuOpen(false)}
-          className="inline-flex min-h-[44px] min-w-[44px] items-center gap-2.5 rounded-xl px-2 font-mono text-lg font-bold tracking-tight text-[var(--text-primary)] transition-colors hover:text-[var(--accent-primary)]"
+          className="inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center rounded-xl px-1 text-[var(--text-primary)] transition-opacity hover:opacity-90"
           aria-label="E. Shanmugam — Back to Home"
         >
-          <span className="flex h-9 w-9 items-center justify-center rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-primary)] text-sm font-bold text-[var(--accent-primary)]">
-            {PORTFOLIO_DATA.profile.monogram}
-          </span>
-          <span className="hidden text-sm font-sans font-semibold tracking-normal sm:inline">
-            {PORTFOLIO_DATA.profile.name}
-          </span>
+          <BrandLogo className="h-9 w-auto max-w-[152px] sm:h-10 sm:max-w-none" decorative />
         </a>
 
         {/* Desktop Navigation */}

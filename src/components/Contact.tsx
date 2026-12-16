@@ -11,6 +11,7 @@ import {
   Phone,
 } from "lucide-react";
 import { PORTFOLIO_DATA } from "@/data/portfolio";
+import { BrandLogo } from "@/components/BrandLogo";
 
 export function Contact() {
   const [copied, setCopied] = useState(false);
@@ -166,10 +167,8 @@ export function Contact() {
       {/* Minimal Footer with Back-to-Top */}
       <footer className="no-print border-t border-[var(--border-subtle)] bg-[var(--bg-surface)]">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 py-6 sm:flex-row sm:px-6 lg:px-8">
-          <div className="flex items-center gap-2.5 text-center sm:text-left">
-            <span className="font-mono text-sm font-bold text-[var(--accent-primary)]">
-              {PORTFOLIO_DATA.profile.monogram}
-            </span>
+          <div className="flex items-center gap-3 text-center sm:text-left">
+            <BrandLogo variant="icon" className="h-8 w-8 shrink-0" decorative />
             <p className="text-xs text-[var(--text-secondary)] sm:text-sm">
               {PORTFOLIO_DATA.profile.name} • Full-Stack .NET, React.js, SQL &amp; Power BI
             </p>
